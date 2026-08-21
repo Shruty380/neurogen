@@ -1,0 +1,112 @@
+{
+  "APOE": {
+    "gene_symbol": "APOE",
+    "official_full_name": "APOE",
+    "description": "apolipoprotein E",
+    "chromosome": "19",
+    "map_location": "19q13.32",
+    "summary": "The protein encoded by this gene is a major apoprotein of the chylomicron. It binds to a specific liver and peripheral cell receptor, and is essential for the normal catabolism of triglyceride-rich lipoprotein constituents. This gene maps to chromosome 19 in a cluster with the related apolipoprotein C1 and C2 genes. Mutations in this gene result in familial dysbetalipoproteinemia, or type III hyperlipoproteinemia (HLP III), in which increased plasma cholesterol and triglycerides are the consequence of impaired clearance of chylomicron and VLDL remnants. [provided by RefSeq, Jun 2016]",
+    "ncbi_gene_id": "348",
+    "ncbi_url": "https://www.ncbi.nlm.nih.gov/gene/348",
+    "status": "success"
+  },
+  "APP": {
+    "gene_symbol": "APP",
+    "official_full_name": "APP",
+    "description": "amyloid beta precursor protein",
+    "chromosome": "21",
+    "map_location": "21q21.3",
+    "summary": "This gene encodes a cell surface receptor and transmembrane precursor protein that is cleaved by secretases to form a number of peptides. Some of these peptides are secreted and can bind to the acetyltransferase complex APBB1/TIP60 to promote transcriptional activation, while others form the protein basis of the amyloid plaques found in the brains of patients with Alzheimer disease. In addition, two of the peptides are antimicrobial peptides, having been shown to have bacteriocidal and antifungal activities. Mutations in this gene have been implicated in autosomal dominant Alzheimer disease and cerebroarterial amyloidosis (cerebral amyloid angiopathy). Multiple transcript variants encoding several different isoforms have been found for this gene. [provided by RefSeq, Aug 2014]",
+    "ncbi_gene_id": "351",
+    "ncbi_url": "https://www.ncbi.nlm.nih.gov/gene/351",
+    "status": "success"
+  },
+  "PSEN1": {
+    "gene_symbol": "PSEN1",
+    "official_full_name": "PSEN1",
+    "description": "presenilin 1",
+    "chromosome": "14",
+    "map_location": "14q24.2",
+    "summary": "Alzheimer's disease (AD) patients with an inherited form of the disease carry mutations in the presenilin proteins (PSEN1; PSEN2) or in the amyloid precursor protein (APP). These disease-linked mutations result in increased production of the longer form of amyloid-beta (main component of amyloid deposits found in AD brains). Presenilins are postulated to regulate APP processing through their effects on gamma-secretase, an enzyme that cleaves APP. Also, it is thought that the presenilins are involved in the cleavage of the Notch receptor, such that they either directly regulate gamma-secretase activity or themselves are protease enzymes. Several alternatively spliced transcript variants encoding different isoforms have been identified for this gene, the full-length nature of only some have been determined. [provided by RefSeq, Aug 2008]",
+    "ncbi_gene_id": "5663",
+    "ncbi_url": "https://www.ncbi.nlm.nih.gov/gene/5663",
+    "status": "success"
+  },
+  "SNCA": {
+    "gene_symbol": "SNCA",
+    "official_full_name": "SNCA",
+    "description": "synuclein alpha",
+    "chromosome": "4",
+    "map_location": "4q22.1",
+    "summary": "Alpha-synuclein is a member of the synuclein family, which also includes beta- and gamma-synuclein. Synucleins are abundantly expressed in the brain and alpha- and beta-synuclein inhibit phospholipase D2 selectively. SNCA may serve to integrate presynaptic signaling and membrane trafficking. Defects in SNCA have been implicated in the pathogenesis of Parkinson disease. SNCA peptides are a major component of amyloid plaques in the brains of patients with Alzheimer's disease. Alternatively spliced transcripts encoding different isoforms have been identified for this gene. [provided by RefSeq, Feb 2016]",
+    "ncbi_gene_id": "6622",
+    "ncbi_url": "https://www.ncbi.nlm.nih.gov/gene/6622",
+    "status": "success"
+  },
+  "LRRK2": {
+    "gene_symbol": "LRRK2",
+    "official_full_name": "LRRK2",
+    "description": "leucine rich repeat kinase 2",
+    "chromosome": "12",
+    "map_location": "12q12",
+    "summary": "This gene is a member of the leucine-rich repeat kinase family and encodes a protein with an ankryin repeat region, a leucine-rich repeat (LRR) domain, a kinase domain, a DFG-like motif, a RAS domain, a GTPase domain, a MLK-like domain, and a WD40 domain. The protein is present largely in the cytoplasm but also associates with the mitochondrial outer membrane. Mutations in this gene have been associated with Parkinson disease-8. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "120892",
+    "ncbi_url": "https://www.ncbi.nlm.nih.gov/gene/120892",
+    "status": "success"
+  },
+  "PINK1": {
+    "gene_symbol": "PINK1",
+    "official_full_name": "PINK1",
+    "description": "PTEN induced kinase 1",
+    "chromosome": "1",
+    "map_location": "1p36.12",
+    "summary": "This gene encodes a serine/threonine protein kinase that localizes to mitochondria. It is thought to protect cells from stress-induced mitochondrial dysfunction. Mutations in this gene cause one form of autosomal recessive early-onset Parkinson disease. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "65018",
+    "ncbi_url": "https://www.ncbi.nlm.nih.gov/gene/65018",
+    "status": "success"
+  },
+  "SOD1": {
+    "gene_symbol": "SOD1",
+    "official_full_name": "SOD1",
+    "description": "superoxide dismutase 1",
+    "chromosome": "21",
+    "map_location": "21q22.11",
+    "summary": "The protein encoded by this gene binds copper and zinc ions and is one of two isozymes responsible for destroying free superoxide radicals in the body. The encoded isozyme is a soluble cytoplasmic protein, acting as a homodimer to convert naturally-occuring but harmful superoxide radicals to molecular oxygen and hydrogen peroxide. The other isozyme is a mitochondrial protein. In addition, this protein contains an antimicrobial peptide that displays antibacterial, antifungal, and anti-MRSA activity against E. coli, E. faecalis, S. aureus, S. aureus MRSA LPV+, S. agalactiae, and yeast C. krusei. Mutations in this gene have been implicated as causes of familial amyotrophic lateral sclerosis. Rare transcript variants have been reported for this gene. [provided by RefSeq, Jul 2020]",
+    "ncbi_gene_id": "6647",
+    "ncbi_url": "https://www.ncbi.nlm.nih.gov/gene/6647",
+    "status": "success"
+  },
+  "C9orf72": {
+    "gene_symbol": "C9orf72",
+    "official_full_name": "C9orf72",
+    "description": "C9orf72-SMCR8 complex subunit",
+    "chromosome": "9",
+    "map_location": "9p21.2",
+    "summary": "The protein encoded by this gene plays an important role in the regulation of endosomal trafficking, and has been shown to interact with Rab proteins that are involved in autophagy and endocytic transport. Expansion of a GGGGCC repeat from 2-22 copies to 700-1600 copies in the intronic sequence between alternate 5' exons in transcripts from this gene is associated with 9p-linked ALS (amyotrophic lateral sclerosis) and FTD (frontotemporal dementia) (PMID: 21944778, 21944779). Studies suggest that hexanucleotide expansions could result in the selective stabilization of repeat-containing pre-mRNA, and the accumulation of insoluble dipeptide repeat protein aggregates that could be pathogenic in FTD-ALS patients (PMID: 23393093). Alternative splicing results in multiple transcript variants encoding different isoforms. [provided by RefSeq, Jul 2016]",
+    "ncbi_gene_id": "203228",
+    "ncbi_url": "https://www.ncbi.nlm.nih.gov/gene/203228",
+    "status": "success"
+  },
+  "FUS": {
+    "gene_symbol": "FUS",
+    "official_full_name": "FUS",
+    "description": "FUS RNA binding protein",
+    "chromosome": "16",
+    "map_location": "16p11.2",
+    "summary": "This gene encodes a multifunctional protein component of the heterogeneous nuclear ribonucleoprotein (hnRNP) complex. The hnRNP complex is involved in pre-mRNA splicing and the export of fully processed mRNA to the cytoplasm. This protein belongs to the FET family of RNA-binding proteins which have been implicated in cellular processes that include regulation of gene expression, maintenance of genomic integrity and mRNA/microRNA processing. Alternative splicing results in multiple transcript variants. Defects in this gene result in amyotrophic lateral sclerosis type 6. [provided by RefSeq, Sep 2009]",
+    "ncbi_gene_id": "2521",
+    "ncbi_url": "https://www.ncbi.nlm.nih.gov/gene/2521",
+    "status": "success"
+  },
+  "HTT": {
+    "gene_symbol": "HTT",
+    "official_full_name": "HTT",
+    "description": "huntingtin",
+    "chromosome": "4",
+    "map_location": "4p16.3",
+    "summary": "Huntingtin is a disease gene linked to Huntington's disease, a neurodegenerative disorder characterized by loss of striatal neurons. This is thought to be caused by an expanded, unstable trinucleotide repeat in the huntingtin gene, which translates as a polyglutamine repeat in the protein product. A fairly broad range of trinucleotide repeats (9-35) has been identified in normal controls, and repeat numbers in excess of 40 have been described as pathological. The huntingtin locus is large, spanning 180 kb and consisting of 67 exons. The huntingtin gene is widely expressed and is required for normal development. It is expressed as 2 alternatively polyadenylated forms displaying different relative abundance in various fetal and adult tissues. The larger transcript is approximately 13.7 kb and is expressed predominantly in adult and fetal brain whereas the smaller transcript of approximately 10.3 kb is more widely expressed. The genetic defect leading to Huntington's disease may not necessarily eliminate transcription, but may confer a new property on the mRNA or alter the function of the protein. One candidate is the huntingtin-associated protein-1, highly expressed in brain, which has increased affinity for huntingtin protein with expanded polyglutamine repeats. This gene contains an upstream open reading frame in the 5' UTR that inhibits expression of the huntingtin gene product through translational repression. [provided by RefSeq, Jul 2016]",
+    "ncbi_gene_id": "3064",
+    "ncbi_url": "https://www.ncbi.nlm.nih.gov/gene/3064",
+    "status": "success"
+  }
+}

@@ -64,3 +64,28 @@ if __name__ == "__main__":
     import os
     port = int(os.environ.get("PORT", 8080))
     uvicorn.run(app, host="0.0.0.0", port=port)
+@app.post("/admin/reseed")
+def admin_reseed():
+    """One-time admin endpoint: migrates schema and reseeds with real NCBI gene data."""
+    import sqlite3, os, sys, importlib
+    from fastapi import HTTPException
+    try:
+        db_path = os.path.join(os.path.dirname(__file__), "neuroregen.db")
+        conn = sqlite3.connect(db_path)
+        cur = conn.cursor()
+        for table in ["genes", "biomarkers"]:
+            try:
+                cur.execute(f"ALTER TABLE {table} ADD COLUMN source VARCHAR(300)")
+            except sqlite3.OperationalError:
+                pass
+        conn.commit()
+        conn.close()
+
+        sys.path.insert(0, os.path.dirname(__file__))
+        import seed_data
+        importlib.reload(seed_data)
+        seed_data.seed()
+
+        return {"status": "success", "message": "Database migrated and reseeded with real NCBI data"}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))

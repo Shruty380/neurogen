@@ -7,7 +7,7 @@ load_dotenv()
 
 # Your email is required by NCBI - they contact you if you overuse their API
 Entrez.email = os.getenv("NCBI_EMAIL", "shruty1522@gmail.com")
-Entrez.api_key = os.getenv("NCBI_API_KEY", "")
+Entrez.api_key = os.getenv("NCBI_API_KEY") or None
 
 def fetch_gene_info(gene_symbol: str, organism: str = "Homo sapiens") -> dict:
     """
@@ -145,3 +145,37 @@ def search_pubmed(query: str, max_results: int = 5) -> dict:
         
     except Exception as e:
         return {"error": str(e), "query": query}
+    
+def fetch_gene_summary(gene_symbol: str, organism: str = "Homo sapiens") -> dict:
+    try:
+        search_term = f"{gene_symbol}[Gene Name] AND {organism}[Organism]"
+        search_handle = Entrez.esearch(db="gene", term=search_term, retmax=1)
+        search_results = Entrez.read(search_handle)
+        search_handle.close()
+
+        if not search_results["IdList"]:
+            return {"error": f"Gene {gene_symbol} not found in NCBI"}
+
+        gene_id = search_results["IdList"][0]
+
+        summary_handle = Entrez.esummary(db="gene", id=gene_id, version="2.0")
+        summary_data = Entrez.read(summary_handle)
+        summary_handle.close()
+
+        doc = summary_data["DocumentSummarySet"]["DocumentSummary"][0]
+
+        return {
+            "gene_symbol": gene_symbol,
+            "official_full_name": doc.get("Name", ""),
+            "description": doc.get("Description", ""),
+            "chromosome": doc.get("Chromosome", ""),
+            "map_location": doc.get("MapLocation", ""),
+            "summary": doc.get("Summary", ""),
+            "ncbi_gene_id": gene_id,
+            "ncbi_url": f"https://www.ncbi.nlm.nih.gov/gene/{gene_id}",
+            "status": "success"
+        }
+
+    except Exception as e:
+        return {"error": str(e), "gene_symbol": gene_symbol}
+    

@@ -28,6 +28,7 @@ class Gene(Base):
     role = Column(Text)
     risk_level = Column(String(20))
     disease_id = Column(Integer, ForeignKey("diseases.id"))
+    source = Column(String(300))
 
     disease = relationship("Disease", back_populates="genes")
 
@@ -41,5 +42,6 @@ class Biomarker(Base):
     sample_source = Column(String(50))
     clinical_significance = Column(Text)
     disease_id = Column(Integer, ForeignKey("diseases.id"))
+    source = Column(String(300))
 
     disease = relationship("Disease", back_populates="biomarkers")
