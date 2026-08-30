@@ -2,20 +2,23 @@ from fastapi import APIRouter
 from pydantic import BaseModel
 from typing import Optional
 from app.ai.biomarker_model import biomarker_classifier
+from fastapi import HTTPException
 
 router = APIRouter(prefix="/ai", tags=["AI Models"])
 
+from pydantic import BaseModel, Field
+
 class BiomarkerInput(BaseModel):
-    amyloid_beta_42: Optional[float] = 1200.0
-    phospho_tau_181: Optional[float] = 180.0
-    neurofilament_light: Optional[float] = 1500.0
-    alpha_synuclein: Optional[float] = 1200.0
-    dopamine_transporter: Optional[float] = 70.0
-    sod1_activity: Optional[float] = 85.0
-    huntingtin_mutant: Optional[float] = 50.0
-    glial_fibrillary_acidic_protein: Optional[float] = 150.0
-    brain_derived_neurotrophic_factor: Optional[float] = 18.0
-    inflammatory_index: Optional[float] = 4.0
+    amyloid_beta_42: Optional[float] = Field(1200.0, ge=0, le=5000)
+    phospho_tau_181: Optional[float] = Field(180.0, ge=0, le=2000)
+    neurofilament_light: Optional[float] = Field(1500.0, ge=0, le=10000)
+    alpha_synuclein: Optional[float] = Field(1200.0, ge=0, le=10000)
+    dopamine_transporter: Optional[float] = Field(70.0, ge=0, le=200)
+    sod1_activity: Optional[float] = Field(85.0, ge=0, le=200)
+    huntingtin_mutant: Optional[float] = Field(50.0, ge=0, le=500)
+    glial_fibrillary_acidic_protein: Optional[float] = Field(150.0, ge=0, le=1000)
+    brain_derived_neurotrophic_factor: Optional[float] = Field(18.0, ge=0, le=100)
+    inflammatory_index: Optional[float] = Field(4.0, ge=0, le=50)
 
 @router.post("/predict/disease")
 def predict_disease(biomarkers: BiomarkerInput):
@@ -23,9 +26,12 @@ def predict_disease(biomarkers: BiomarkerInput):
     Predict neurodegenerative disease from biomarker levels.
     Uses a Random Forest classifier trained on synthetic biological data.
     """
-    biomarker_dict = biomarkers.dict()
-    result = biomarker_classifier.predict(biomarker_dict)
-    return result
+    try:
+        biomarker_dict = biomarkers.model_dump()
+        result = biomarker_classifier.predict(biomarker_dict)
+        return result
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Prediction failed: {str(e)}")
 
 @router.get("/demo/alzheimers")
 def demo_alzheimers_prediction():

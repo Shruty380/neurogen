@@ -65,10 +65,15 @@ if __name__ == "__main__":
     port = int(os.environ.get("PORT", 8080))
     uvicorn.run(app, host="0.0.0.0", port=port)
 @app.post("/admin/reseed")
-def admin_reseed():
+def admin_reseed(key: str):
     """One-time admin endpoint: migrates schema and reseeds with real NCBI gene data."""
     import sqlite3, os, sys, importlib
     from fastapi import HTTPException
+
+    expected_key = os.getenv("ADMIN_KEY")
+    if not expected_key or key != expected_key:
+        raise HTTPException(status_code=403, detail="Forbidden")
+
     try:
         db_path = os.path.join(os.path.dirname(__file__), "neuroregen.db")
         conn = sqlite3.connect(db_path)
